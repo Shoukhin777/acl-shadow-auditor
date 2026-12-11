@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Find firewall access-control rules that are completely covered by one earlier rule in a first-match policy.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Ordered normalized IPv4/IPv6 ACL rules |
+| Output | Fully shadowed rules and differing-action findings |
+| Limits | Does not analyze combined or partial coverage, NAT or vendor semantics; does not change firewalls. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py rules.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Acl #Firewall #NetworkSecurity #Networking #Python #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Detect fully shadowed rules in a simplified ordered IPv4/IPv6 access-control list without accessing network devices.
 
 ## Usage (Python 3.10+)

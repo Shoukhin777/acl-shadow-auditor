@@ -1,0 +1,28 @@
+# ACL Shadow Auditor
+
+> Find firewall access-control rules that are completely covered by one earlier rule in a first-match policy.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Ordered normalized IPv4/IPv6 ACL rules
+- Outputs: Fully shadowed rules and differing-action findings
+- Example: `python tool.py rules.json`
+- Limitations: Does not analyze combined or partial coverage, NAT or vendor semantics; does not change firewalls.
+- Topics: acl, firewall, network-security, networking, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.

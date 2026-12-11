@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "acl-shadow-auditor",
+  "title": "ACL Shadow Auditor",
+  "summary": "Find firewall access-control rules that are completely covered by one earlier rule in a first-match policy.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py rules.json",
+    "inputs": "Ordered normalized IPv4/IPv6 ACL rules",
+    "outputs": "Fully shadowed rules and differing-action findings",
+    "documentation": "README.md",
+    "limitations": "Does not analyze combined or partial coverage, NAT or vendor semantics; does not change firewalls."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "acl",
+    "firewall",
+    "network-security",
+    "networking",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Acl",
+    "#Firewall",
+    "#NetworkSecurity",
+    "#Networking",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Find firewall access-control rules that are completely covered by one earlier rule in a first-match policy. Inputs: Ordered normalized IPv4/IPv6 ACL rules. Outputs: Fully shadowed rules and differing-action findings. Limits: Does not analyze combined or partial coverage, NAT or vendor semantics; does not change firewalls.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}
